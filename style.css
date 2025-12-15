@@ -1,0 +1,19 @@
+/* adicione no final do seu style.css se quiser melhor layout */
+.leds {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-top: 16px;
+}
+.led-control {
+  background: #0b1220;
+  border: 1px solid var(--border);
+  padding: 10px;
+  border-radius: 8px;
+  text-align: center;
+}
+.ledState {
+  display: inline-block;
+  margin-left: 8px;
+  font-weight: 600;
+}
